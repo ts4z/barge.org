@@ -61,9 +61,9 @@ including being paid out.
 
 ## Voting
 
-Registration to a BARGE, Inc. event makes you aBARGE member for a period of no
-less than 2 years.We vote online and the ballots are sent out over email.  So,
-the voting system must have your email address.  We will confirm the voting
+Registration to a BARGE, Inc. event makes you a BARGE member for a period of no
+less than 2 years.  We vote online and the ballots are sent out over email.
+So, the voting system must have your email address.  We will confirm the voting
 system has a good privacy policy.
 
 ## Other Internal Uses
