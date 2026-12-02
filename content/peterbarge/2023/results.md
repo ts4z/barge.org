@@ -1,6 +1,8 @@
 ---
 title: PeterBARGE 2023 Results
 summary: Results for the tournament.
+aliases:
+ - /peterbarge/results/2023
 ---
 
 {{< tournament

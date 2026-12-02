@@ -5,6 +5,8 @@ date: 2024-11-11
 type: sequential-section
 cover:
   image: cover.jpg
+aliases:
+ - /peterbarge/results/2024
 ---
 
 PeterBARGE was held again on November 9th and 10th in 2024, as Peter Secor was still unable to attend BARGE,
