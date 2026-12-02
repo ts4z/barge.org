@@ -4,6 +4,7 @@ date: 2025-01-20
 draft: false
 aliases:
  - /embargo-2025
+ - /embargo/results/2025/
 tags:
  - embargo
  - results

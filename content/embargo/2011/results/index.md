@@ -4,11 +4,11 @@ date: 2011-02-01
 draft: false
 aliases:
  - /embargo-2011
+ - /embargo/results/2011/
+summary: "Complete results for EMBARGO 2011."
 ---
 
 Complete results for EMBARGO 2011.
-
-<!--more-->
 
 Binion's, Las Vegas
 

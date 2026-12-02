@@ -1,6 +1,7 @@
 ---
 aliases:
 - /barge-2016
+- /barge/results/2016
 cover:
   image: logos/barge_2016_logo.png
 date: 2016-08-15
