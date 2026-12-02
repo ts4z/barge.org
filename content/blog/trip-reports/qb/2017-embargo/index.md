@@ -9,8 +9,6 @@ tags:
  - embargo
  - 2024
 summary: My sixth EMBARGO.  "You're going down, buddy."
-cover:
-  image: qb.jpg
 ---
 
 My sixth EMBARGO.  "You're going down, buddy." 
