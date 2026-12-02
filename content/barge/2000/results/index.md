@@ -10,7 +10,7 @@ title: BARGE 2000 Results
 cover:
   image: logos/barge_2000_logo.png
 aliases:
- - /barge/2000/results
+ - /barge/results/2000
 ---
 
 *\[We recovered these from a page on [Andy Hughes'
