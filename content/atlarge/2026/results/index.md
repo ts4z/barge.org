@@ -6,7 +6,7 @@ tags:
 - 2026
 title: ATLARGE 2026 Results
 cover:
-  image: logos/ATLarge_v5.png
+  image: logos/atlarge_v6.png
 ---
 
 ATLARGE 2026 was held at Borgata Hotel Casino and Spa in Atlantic City, NJ.

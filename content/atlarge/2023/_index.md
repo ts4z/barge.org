@@ -7,7 +7,7 @@ tags:
 title: ATLARGE 2023
 type: sequential-section
 cover:
-  image: logos/ATLarge_v5.png
+  image: logos/atlarge_v6.png
 ---
 ATLARGE 2023 was held at The Borgata in Atlantic City from April 21 through
 April 23, 2023.

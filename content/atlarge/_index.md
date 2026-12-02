@@ -10,7 +10,7 @@ params:
   noDate: true
   notInMainMenu: true
 cover:
-  image: logos/AtLarge_v5.png
+  image: logos/atlarge_v6.png
 aliases:
  - /atlarge/Link
 ---

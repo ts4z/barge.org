@@ -8,7 +8,7 @@ tags:
 - results
 draft: false
 cover:
-  image: logos/AtLarge_v5.png
+  image: logos/atlarge_v6.png
 ---
 
 Results as reported in Crunch's BAAP database.

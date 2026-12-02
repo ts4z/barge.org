@@ -6,7 +6,7 @@ tags:
 - 2025
 title: ATLARGE 2025 Results
 cover:
-  image: logos/ATLarge_v5.png
+  image: logos/atlarge_v6.png
 ---
 
 {{< tournament

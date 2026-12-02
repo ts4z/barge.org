@@ -7,7 +7,7 @@ tags:
  - atlarge
  - results
 cover:
-  image: logos/ATLarge_v5.png
+  image: logos/atlarge_v6.png
 ---
 
 We have most results for most ATLARGE events. We are missing results for 2000

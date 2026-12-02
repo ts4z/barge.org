@@ -7,7 +7,7 @@ tags:
 - 2023
 title: "Llew's ATLARGE 2023 Trip Report"
 cover:
-  image: logos/ATLarge_v5.png
+  image: logos/atlarge_v6.png
 summary: "\"I must say that Cafe Vola lived up to the hype. Everything was excellent.\""
 ---
 
