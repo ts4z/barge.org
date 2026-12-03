@@ -9,6 +9,7 @@ date: 2022-02-01
 draft: false
 aliases:
  - /embargo-2022
+ - /embargo/results/2022
 ---
 
 **Resorts World Hotel and Casino, Las Vegas**
