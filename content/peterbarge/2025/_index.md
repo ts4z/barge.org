@@ -5,8 +5,6 @@ date: 2025-08-08
 type: sequential-section
 cover:
   image: cover.jpg
-aliases:
- - /peterbarge/results/2025
 ---
 
 {{< figure src="logo.png" class="floatright40" >}}
