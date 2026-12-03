@@ -48,11 +48,10 @@ information.
 
 ## ARGEM
 
-ARGEM (Annual Recreational Gambling Excursion Maryland) is
-usually held in the early summer.
+[ARGEM](https://argempoker.com) (Annual Recreational Gambling Excursion
+Maryland) is usually held in the early summer.
 
-ARGEM VI was held June 20-22, 2025 at Maryland Live!,
-and ARGEM will be back there from June 12-14, 2026!
+ARGEM VII was held June 12-14, 2026, at Maryland Live!.
 
 Please visit the [ARGEM website](https://argempoker.com) for more
 information...hope to see you in the future!
@@ -82,14 +81,16 @@ back at the Orleans in summer 2026.
 
 {{< hr-clear >}}
 
-{{< logo-left href="/embargo/" src="/logos/embargo_logo_2026.png" alt="EMBARGO logo" >}}
+{{< logo-left href="/embargo/" 
+    src="/logos/embargo_logo_2027.png" 
+    alt="EMBARGO logo" >}}
 
 ## EMBARGO
 
-[EMBARGO]({{< relref "/embargo" >}}) is a winter mini-BARGE, usually hosted early in the year
-and tends to run some more creative tournaments.
+[EMBARGO]({{< relref "/embargo" >}}) is a winter mini-BARGE, hosted early in
+the year, and tends to run some more creative tournaments.
 
-Our most recent events have been at Resorts World in Las Vegas.
+[EMBARGO 2027](/embargo/2027/) will be January 28-30 at the Orleans!
 
 {{< hr-clear >}}
 
