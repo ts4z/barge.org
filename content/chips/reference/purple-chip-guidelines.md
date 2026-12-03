@@ -1,6 +1,6 @@
 ---
 title: Purple Chip Guidelines
-date: 2026-01-07
+date: 2026-12-02
 summary: Guidelines for purple chips.
 author: Tim Showalter
 aliases:
@@ -9,7 +9,7 @@ aliases:
  - /chips/reference/2025-purple-chip-plan/
 ---
 
-Purple chips are limited-issue chips given to event winners and folks who help
+Purple chips are limited-release chips given to event winners and folks who help
 produce chips and put on BARGE.  Main event winners get a permanent entitlement
 to purple chips moving forward.
 
@@ -17,8 +17,7 @@ This has created a lot of work, especially with a few chip sets not produced in 
 Chips have been sometimes held for *years* hoping someone eligible
 would attend again. This is an unwelcome chore, so we are trying to streamline things a bit.
 
-This seems to have worked well for the 2025 batch (which had four chipsets produced)
-so we're keeping to this plan fof 2026.
+This was the plan for 2026 (more or less) and is our general idea for the future.
 
 Our goals are these:
 
@@ -69,23 +68,24 @@ History suggests we have been somewhat haphazard in giving out purple chips.
 This will likely continue.  Everyone involved is encouraged to obey the
 spirit of these rules, not the letter.
 
-We have other make-up sets.  As of this writing, we hope to make up the 2022
-and 2024 sets soon.  These are a little harder to distribute because we can't
-just hand them out.  These chips will be distributed somewhat similarly:
+## Make-Up Sets
 
-* We are making a limited effort to get purple chips to event
-  winners and previous main event winners.
-* We will produce fewer chips, since we can
-  just not produce chips that would violate the one-to-a-customer principle.
+For years where chips were not produced in time for BARGE, we try to use this process, but not everyone attends every year.  Our general strategy is similar.
+
+* We will make a limited effort to get purple chips to event winners and
+  previous main event winners.
+* We produce fewer chips, since we do not produce chips that would violate the
+  one-to-a-customer principle.
 * For anyone who buys a sampler set, we will include purple chips with sampler
   sets.
 * If you are entitled to chips and attend BARGE, we will have chips for you.
-* For anyone else, please let us know how we can get your chips to you.  We
-  will not absorb shipping costs, but we can give chips to your designee, for
-  instance.
+* If you are entitled to chips and do not attend BARGE, please let us know how
+  we can get your chips to you.  We will not absorb shipping costs, but we can
+  give chips to your designee, for instance.
 * In any event, **make-up chips not claimed by the dinner break of the Main
   Event will be forfeit** and will be given to the pictured main event winner
   as additional discretionary chips.  Exceptions must happen in advance,
   because once we hand over chips, we won't ask for them back.
 
-This plan will cover 2026 chip distribution and could change in the future.
+We are all caught up on make-up sets (there are no gap years as of this
+writing) but we're leaving this here in case it happens again.
