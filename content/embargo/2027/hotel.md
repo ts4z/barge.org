@@ -5,7 +5,7 @@ date: 2026-12-14
 author: Rich Bremer
 cover:
   image: logos/embargo_logo_2027.png
-summary: Event schedule for EMBARGO 2026 (which already happened).
+summary: Discount rates on rooms at the Orleans. Book before December 28!
 ---
 
 {{< as-seen-on-the-barge-list >}}
