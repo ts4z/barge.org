@@ -58,9 +58,9 @@ params:
   # nextEvents, these will wrap if they get too long.
   ctas:
     # ..... 01234567890123456789012345678901234*6789* <-- r00ler
-    - link: https://fargopoker.org/registration/
-      text: "Register for FARGO 2026 — Oct 16-18"
-      until: "2026-10-13"
+    - link: /embargo/2027/hotel/
+      text: "EMBARGO Hotel Block Open (until 12/28)"
+      until: "2026-12-29"
   selfHosted: true
   socialShare: true
   showRelatedPosts: true
