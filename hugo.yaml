@@ -89,3 +89,12 @@ outputs:
   home:
     - HTML
     - RSS
+  # Section/tag RSS feeds (index.xml) were half of Search Console's
+  # "crawled - currently not indexed" bucket (89 of 177, Dec 2026 report):
+  # Google crawls them and never indexes them.  Home RSS stays.
+  section:
+    - HTML
+  taxonomy:
+    - HTML
+  term:
+    - HTML
