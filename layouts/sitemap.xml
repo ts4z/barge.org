@@ -30,7 +30,7 @@
   Pointer pages are meta-refresh redirects with noindex; exclude them from the
   sitemap automatically so we don't have to mark each one individually. */ -}}
 
-  {{ range where (where .Pages "Sitemap.Disable" "ne" true) "Type" "ne" "pointer" }}
+  {{ range where (where (where .Pages "Sitemap.Disable" "ne" true) "Type" "ne" "pointer") "Kind" "not in" (slice "taxonomy" "term") }}
     {{- if .Permalink }}
       <url>
         <loc>{{ .Permalink }}</loc>
