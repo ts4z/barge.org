@@ -1,0 +1,111 @@
+name: Deploy HTML to Test
+
+# Publishes what build-test.yml built to https://test.bjrge.org/pr/<PR number>/
+# (or /pr/<branch>/ if that workflow was started by hand).
+#
+# workflow_run always uses the copy of this file on main, and gets secrets even
+# when the PR is from a fork.  So: never check out or run anything from the PR
+# here, and treat the artifact as untrusted data.
+
+on:
+  workflow_run:
+    workflows: [ "Build HTML for Test" ]
+    types: [ completed ]
+
+jobs:
+  find-target:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    outputs:
+      dir: ${{ steps.target.outputs.dir }}
+    steps:
+      - name: find deploy directory
+        id: target
+        # Ask GitHub which PR this is instead of believing the artifact, so one
+        # PR can't overwrite another's preview.  (workflow_run.pull_requests is
+        # empty for forks.)  No match means that the PR was closed or has newer
+        # commits, so there is nothing to deploy.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event.workflow_run.event }}
+          HEAD_OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [[ "$EVENT" == pull_request ]]; then
+            dir=$(gh api -X GET "repos/$GITHUB_REPOSITORY/pulls" \
+              -f state=open -f base=main -f head="$HEAD_OWNER:$HEAD_BRANCH" \
+              --jq '.[] | select(.head.sha == env.HEAD_SHA) | .number')
+            if [[ -z "$dir" ]]; then
+              echo "No open PR is at $HEAD_SHA; not deploying."
+              exit 0
+            fi
+            [[ "$dir" =~ ^[0-9]+$ ]] || { echo "bad PR number: $dir" >&2; exit 1; }
+          else
+            dir=$HEAD_BRANCH
+            [[ "$dir" =~ ^[A-Za-z0-9._-]+$ && "$dir" != .* ]] || {
+              echo "unsafe deploy directory: $dir" >&2; exit 1; }
+          fi
+          echo "dir=$dir" >> "$GITHUB_OUTPUT"
+
+  deploy-to-test-dot-bjrge-dot-org:
+    needs: find-target
+    if: ${{ needs.find-target.outputs.dir != '' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: test.bjrge.org
+      url: https://test.bjrge.org/pr/${{ needs.find-target.outputs.dir }}/
+    permissions:
+      actions: read     # download the other workflow's artifact
+      statuses: write   # report back to the PR
+    concurrency:
+      group: deploy-test-${{ needs.find-target.outputs.dir }}
+      cancel-in-progress: true
+    steps:
+      - name: download built site
+        uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: public
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: remove anything the web server might execute
+        # Files only: some of our aliases are directories named like foo.php.
+        run: |
+          find public -type f \( -name '.*' -o -iname '*.php*' -o -iname '*.phtml' \
+            -o -iname '*.phar' -o -iname '*.shtml' -o -iname '*.cgi' \
+            -o -iname '*.fcgi' -o -iname '*.pl' -o -iname '*.py' -o -iname '*.rb' \
+            -o -iname '*.sh' \) -print -delete
+      - name: rsync 'public' to test host
+        uses: burnett01/rsync-deployments@7.0.1
+        with:
+          path: public/
+          remote_host: ${{ secrets.HOST }}
+          remote_key: ${{ secrets.SSH_KEY }}
+          remote_path: /home/timshow/test.bjrge.org/pr/${{ needs.find-target.outputs.dir }}/
+          remote_user: ${{ secrets.USER }}
+          # Not -a or -l: symlinks from a PR must not be copied.
+          switches: -vzr --delete
+      - name: report result on the PR
+        # workflow_run jobs don't appear in the PR's checks by themselves.
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          DIR: ${{ needs.find-target.outputs.dir }}
+          RESULT: ${{ job.status }}
+        run: |
+          if [[ "$RESULT" == success ]]; then
+            state=success
+            url="https://test.bjrge.org/pr/$DIR/"
+            description="Preview deployed; see Details"
+          else
+            state=failure
+            url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            description="Preview deploy: $RESULT"
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" \
+            -f state="$state" -f context=test.bjrge.org \
+            -f target_url="$url" -f description="$description"
