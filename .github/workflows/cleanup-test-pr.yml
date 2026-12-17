@@ -1,11 +1,14 @@
 name: Remove PR Build from Test
 
-# Deletes https://test.bjrge.org/<PR number>/ (created by
-# build-deploy-test.yml) once the PR is merged or closed.  Each build is
+# Deletes https://test.bjrge.org/pr/<PR number>/ (created by
+# deploy-test.yml) once the PR is merged or closed.  Each build is
 # several hundred MB, so they shouldn't accumulate.
 
+# pull_request_target, unlike pull_request, gets secrets for PRs from forks.
+# That is safe only because this never checks out or runs anything from the PR.
+
 on:
-  pull_request:
+  pull_request_target:
     branches: [ "main" ]
     types: [ closed ]
 
@@ -13,8 +16,7 @@ jobs:
   remove-pr-build:
     runs-on: ubuntu-latest
     environment: test.bjrge.org
-    permissions:
-      contents: read
+    permissions: {}
     steps:
       - name: remove PR directory from test host
         env:

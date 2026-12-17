@@ -1,7 +1,10 @@
-name: Build and Deploy HTML to Test
+name: Build HTML for Test
 
-# Each PR deploys to https://test.bjrge.org/pr/<PR number>/.
-# PR directories are removed by cleanup-test-pr.yml when the PR closes.
+# Builds the site for a PR and saves it as an artifact.  deploy-test.yml then
+# publishes it to https://test.bjrge.org/pr/<PR number>/.
+#
+# These are separate because GitHub never gives secrets to pull_request runs
+# from forks.  This half runs the PR's code, so it must not need any secrets.
 
 on:
   pull_request:
@@ -13,12 +16,8 @@ env:
   DEPLOY_DIR: ${{ github.event.pull_request.number || github.ref_name }}
 
 jobs:
-  build-and-deploy-to-test-dot-bjrge-dot-org:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: test.bjrge.org
-      # Shows up as a "View deployment" button on the PR.
-      url: https://test.bjrge.org/pr/${{ github.event.pull_request.number || github.ref_name }}/
     permissions:
       contents: read
     concurrency:
@@ -56,12 +55,11 @@ jobs:
             xargs -0 sed -i "s#https://test\.bjrge\.org/#https://test.bjrge.org/pr/${DEPLOY_DIR}/#g"
       - name: list public directory
         run: find public -type f
-      - name: rsync 'public' to test host
-        uses: burnett01/rsync-deployments@7.0.1
+      - name: save 'public' for deploy-test.yml
+        uses: actions/upload-artifact@v7
         with:
+          name: site
           path: public/
-          remote_host: ${{ secrets.HOST }}
-          remote_key: ${{ secrets.SSH_KEY }}
-          remote_path: /home/timshow/test.bjrge.org/pr/${{ env.DEPLOY_DIR }}/
-          remote_user: ${{ secrets.USER }}
-          switches: -vzr --delete
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 1    # mostly images, which don't compress
