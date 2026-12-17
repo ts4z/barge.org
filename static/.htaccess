@@ -1,0 +1,10 @@
+# Apache settings for www.barge.org.  Hugo copies this to the site root.
+# It only works if the server's AllowOverride includes FileInfo.
+
+# /BARGE is a common way to type /barge.  This can't be a Hugo alias: that would
+# create BARGE/ next to barge/, which collide on case-insensitive filesystems
+# (Macs and PCs).
+<IfModule mod_alias.c>
+RedirectMatch 301 "^/BARGE/?$" "/barge/"
+RedirectMatch 301 "^/BARGE/(.+)$" "/barge/$1"
+</IfModule>
