@@ -135,9 +135,15 @@ body {
   right: 0;
 }
 
-/* On hover, add a black background color with a little bit see-through */
-.ss-ctrl:hover {
+/* On hover or keyboard focus, add a black background color with a little bit see-through */
+.ss-ctrl:hover,
+.ss-ctrl:focus-visible {
   background-color: rgba(0,0,0,0.8);
+}
+
+.ss-ctrl:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -2px;
 }
 
 /* On narrow viewports (phones), drop the float so following content —

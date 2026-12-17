@@ -14,8 +14,8 @@ invoked on the same page once.  */ -}}
   {{ end }}
   
   <!-- Next and previous buttons -->
-  <a class="ss-ctrl ss-prev" onclick="stepSlide('ss{{- $classID -}}', -1)">&#10094;</a>
-  <a class="ss-ctrl ss-next" onclick="stepSlide('ss{{- $classID -}}', 1)">&#10095;</a>
+  <button type="button" class="ss-ctrl ss-prev" aria-label="Previous photo" onclick="stepSlide('ss{{- $classID -}}', -1)">&#10094;</button>
+  <button type="button" class="ss-ctrl ss-next" aria-label="Next photo" onclick="stepSlide('ss{{- $classID -}}', 1)">&#10095;</button>
 
   <script> initSlides("ss{{- $classID -}}",
             {{- if .Params.time -}}
