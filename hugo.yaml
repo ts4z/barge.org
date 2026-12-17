@@ -85,6 +85,11 @@ params:
   disableSpecial1stPost: true
   # we do the footer by hand
   hideFooter: true
+build:
+  # Delete files in public/ that this build did not produce, such as pages
+  # and feeds we have since dropped.
+  cleanDestinationDir:
+    enable: true
 outputs:
   home:
     - HTML
