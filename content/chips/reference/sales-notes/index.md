@@ -22,7 +22,7 @@ than the Google Sheet -- there were fewer errors.  The form was rigged up to
 post to a Google Sheet, which was then fed into the actual order.  The form had
 some usability mistakes.  Make sure an "address" form has city/state/zip
 fields.  People expect these, and since he got cute and made this a
-`&lt;textarea&gt;`, some folks left out their city.  Also, make sure the "pay
+`textarea`, some folks left out their city.  Also, make sure the "pay
 now" information is on the submission confirmation.
 
 Whoever collects the money needs to reconcile the amounts posted to the
