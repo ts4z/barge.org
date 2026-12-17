@@ -90,7 +90,7 @@ back at the Orleans in summer 2026.
 [EMBARGO]({{< relref "/embargo" >}}) is a winter mini-BARGE, hosted early in
 the year, and tends to run some more creative tournaments.
 
-[EMBARGO 2027](/embargo/2027/) will be January 28-30 at the Orleans!
+[EMBARGO 2027]({{< relref "/embargo/2027" >}}) will be January 28-30 at the Orleans!
 
 {{< hr-clear >}}
 
