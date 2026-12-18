@@ -1,7 +1,6 @@
 ---
 title: PeterBARGE Results
 draft: false
-date: 2025-09-20
 summary: PeterBARGE results by year.
 type: title-gallery
 tags:
