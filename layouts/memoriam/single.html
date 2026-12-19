@@ -48,7 +48,9 @@
   <div>BARGE Main Event Winner {{ .Params.mainEventChamp }}</div>
   {{- end }}
 
-  <img src="{{ (partial "web_image.html" (dict "img" (.Resources.Get .Params.image))).RelPermalink }}"
+  {{- $portrait := partial "web_image.html" (dict "img" (.Resources.Get .Params.image)) }}
+  <img src="{{ $portrait.RelPermalink }}"
+       width="{{ $portrait.Width }}" height="{{ $portrait.Height }}"
        alt="{{ .Title }}" class="friend-image"/>
 
   {{- if .Content }}

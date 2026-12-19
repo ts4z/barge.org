@@ -3,5 +3,5 @@
   {{- $img = $img.Resize (printf "%sx" (.Get "width")) -}}
 {{- end -}}
 <figure>
-  <img loading="lazy" src="{{ $img.RelPermalink }}" alt="{{ .Get "alt" }}"{{ with .Get "width" }} width="{{ . }}"{{ end }}>
+  <img loading="lazy" src="{{ $img.RelPermalink }}" alt="{{ .Get "alt" }}" width="{{ $img.Width }}" height="{{ $img.Height }}">
 </figure>

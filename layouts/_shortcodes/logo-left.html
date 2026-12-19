@@ -5,6 +5,7 @@
   <span class="logo-pad">
     <img class="logo-left" loading="lazy"
          alt="{{- .Get "alt" | default "logo" -}}"
-         src="{{- $inline.RelPermalink -}}">
+         src="{{- $inline.RelPermalink -}}"
+     width="{{ $inline.Width }}" height="{{ $inline.Height }}">
   </span>
 </a>

@@ -48,7 +48,10 @@ SOFTWARE.
     {{- if .Param "large" }}
     <div>
       <figure>
-        <img src="{{.Param "large"}}" alt="{{ .Title }}">
+        {{- $original := .Resources.Get (.Param "large") }}
+        {{- /* The originals are PNGs of 1-2MB; show a much smaller WebP, linked to the original. */}}
+        {{- $img := $original.Process "webp q90" }}
+        <a href="{{ $original.RelPermalink }}"><img src="{{ $img.RelPermalink }}" alt="{{ .Title }}" width="{{ $img.Width }}" height="{{ $img.Height }}"></a>
       </figure>
     </div>
     {{- end }}
