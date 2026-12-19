@@ -1,0 +1,6 @@
+{{- /* Fills in the theme's hook for the top of a page: upcoming events and
+calls to action.  Pages can turn these off with "hidePlugs: true".  */ -}}
+{{- if not (.Param "hidePlugs") }}
+  {{- partial "next-events.html" . }}
+  {{- partial "ctas.html" . }}
+{{- end }}

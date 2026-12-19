@@ -1,7 +1,4 @@
-{{- if not (.Param "hidePlugs") }}
-  {{- partial "next-events.html" . }}
-  {{- partial "ctas.html" . }}
-{{- end }}
+{{- partial "extend_pre_content.html" . }}
 
 {{- if not .IsHome | and .Title }}
 <header class="page-header">
