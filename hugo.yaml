@@ -20,6 +20,12 @@ taxonomies:
   tag: tags
 params:
   env: production
+  # Shrink larger images to these widths (in pixels) when building.  Implemented
+  # in the theme; see web_image.html there.
+  contentImages:
+    maxWidth: 1440        # content column is 720px; doubled for sharp screens
+    maxWidthByClass:
+      atlg-image: 600     # gallery tiles
   # Directories to scan in static directory for extra stuff for sitemap.xml.
   # See layouts/sitemap.xml.
   sitemapStaticDirectories:
