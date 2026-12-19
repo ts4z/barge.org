@@ -11,6 +11,10 @@ params:
   notInMainMenu: true
 cover:
   image: logos/atlarge_v6.png
+cascade:
+  params:
+    assets:
+      favicon: atlarge-favicon.ico
 aliases:
  - /atlarge/Link
 ---

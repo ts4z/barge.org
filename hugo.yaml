@@ -85,6 +85,8 @@ params:
   #   URL: "https://github.com/ts4z/barge.org/tree/main/content"
   #   Text: "Suggest Changes" # edit text
   #   appendFilePath: true # to append file path to Edit link
+  assets:
+    safari_pinned_tab: false  # we don't have one
   # Menus in the page header, in order.  Pages can set "notInMainMenu: true".
   headerMenus:
     - events
