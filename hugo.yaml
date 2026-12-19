@@ -81,6 +81,7 @@ params:
     # - "x"
   ShowBreadcrumbs: true
   ShowPostNavLinks: true
+  ShowListMeta: true  # dates under the titles of list pages, too
   # editPost:
   #   URL: "https://github.com/ts4z/barge.org/tree/main/content"
   #   Text: "Suggest Changes" # edit text
