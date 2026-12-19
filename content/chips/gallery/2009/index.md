@@ -25,7 +25,7 @@ The r00lbot sayings used are:
 
 *  "Man this game just keeps getting better."
 *  "Bet more win more!"
-*  "ATM is -----&gt; that way."
+*  "ATM is \-\-\-\-\-&gt; that way."
 *  "Call this if you don't like money."
 *  "I didn't hear what you said. Busy stacking chips."
 *  "It's about time the cards started to recognize the talent!"
