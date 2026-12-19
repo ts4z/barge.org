@@ -23,6 +23,15 @@ jobs:
           submodules: true  # Fetch Hugo themes (true OR recursive)
           fetch-depth: 0    # Fetch all history for .GitInfo and .Lastmod
           persist-credentials: false
+      - name: install exiftool
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy --no-install-recommends libimage-exiftool-perl
+      - name: check images for GPS data
+        run: |
+          scripts/check_image_gps.py || {
+            echo "::error::Image check failed; see the log.  To remove GPS data, run scripts/fix_image_gps.py and commit the result." >&2
+            exit 1; }
       - name: Hugo setup
         # 3.2.1
         uses: peaceiris/actions-hugo@2752ce1d29631191ea3f27c23495fa06139a5b78
