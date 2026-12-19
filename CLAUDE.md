@@ -4,14 +4,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Build and Development Commands
 
+Note that different developers use different hostnames, always use the local
+host's name or `localhost` if you aren't sure.  In the examples below, we have
+substituted `$LOCALHOSTNAME` for the real hostnames.
+
 ```bash
 # Start local dev server (live reload)
-# Always pkill first — dgrm4 runs exactly one Hugo at a time — and bind externally
+# Always pkill first — $LOCALHOSTNAME runs exactly one Hugo at a time — and bind externally
 # so the server is reachable from another device over Tailscale. The default
-# 127.0.0.1 binding is invisible from anywhere but dgrm4 itself.
+# 127.0.0.1 binding is invisible from anywhere but $LOCALHOSTNAME itself.
 pkill hugo
-hugo server --bind 0.0.0.0 --baseURL http://dgrm4:1313/ --appendPort=false
-# then open http://dgrm4:1313/
+hugo server --bind 0.0.0.0 --baseURL http://$LOCALHOSTNAME:1313/ --appendPort=false
+# then open http://$LOCALHOSTNAME:1313/
 
 # Build for production
 hugo
@@ -21,7 +25,7 @@ hugo --environment staging
 
 # Build with drafts visible
 pkill hugo
-hugo server --bind 0.0.0.0 --baseURL http://dgrm4:1313/ --appendPort=false --buildDrafts
+hugo server --bind 0.0.0.0 --baseURL http://$LOCALHOSTNAME:1313/ --appendPort=false --buildDrafts
 ```
 
 The site builds to `public/`. The staging config in `config/staging/hugo.yaml` overrides the base URL to `https://test.bjrge.org/`.
