@@ -196,27 +196,30 @@ a.title-card {
   width: auto;
 }
 
-.topmenu {
+.menu-container .menu {
     display: flex;
     list-style: none;
     word-break: keep-all;
     overflow-x: auto;
     white-space: nowrap;
     line-height: 1.5;
+    column-gap: 0;  /* spacing is on the items */
 }
 
-.topmenu li {
+.menu-container .menu li {
     display: inline-block;
     margin: auto calc(var(--gap) / 2);
 }
 
-.topmenu a {
+.menu-container .menu a {
     font-size: 16px;
+    display: inline;
 }
 
-.topmenu .active {
+.menu-container .menu .active {
     font-weight: 500;
     border-bottom: 2px solid currentColor;
+    text-decoration: none;  /* replaced by the border */
 }
 
 /* Container for both menus */
@@ -254,13 +257,15 @@ a.title-card {
         align-items: flex-start;
     }
 
-    .topmenu {
+    .menu-container .menu {
         width: 100%;
         justify-content: flex-end;
     }
 }
 
-.nav {
+.header-nav {
+    padding: 0;
+    column-gap: 0;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
