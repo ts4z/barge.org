@@ -17,7 +17,9 @@ aliases:
  - /registration
 cover:
   image: cover.jpg
-  caption: TOC in progress at BARGE 2024.
+  caption: >-
+      TOC in progress at [BARGE 2024]({{< relref "/barge/2024" >}}).
+      [Photo by Rodney Chen.](https://flickr.com/photos/beakertehmuppet/53926920712/in/album-72177720319591018/)
 menu: events
 ---
 Quick Links for [BARGE 2026]({{< relref "2026/" >}}):
@@ -105,11 +107,6 @@ about BARGE (the event), remember that it is organized by the organizers under
 the direction of the [BARGE, Inc.]({{< relref "/inc" >}}) directors &mdash; the directors are
 probably who you want to work with.  A list of directors can be found
 [here]({{< relref "/inc/officers" >}}).
-
------
-
-Cover image: TOC in progress at BARGE 2024.
-[Photo by Rodney Chen.](https://flickr.com/photos/beakertehmuppet/53926920712/in/album-72177720319591018/)
 
 -----
 
