@@ -28,6 +28,7 @@ params:
       atlg-image: 600     # gallery tiles
   cover:
     maxHeight: 25vh       # cover images take at most a quarter of the window
+    linkFullImages: true  # featured covers link to the full-size image
   # Directories to scan in static directory for extra stuff for sitemap.xml.
   # See layouts/sitemap.xml.
   sitemapStaticDirectories:
