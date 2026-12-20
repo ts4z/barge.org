@@ -1,0 +1,30 @@
+# BARGE.org
+
+> BARGE (Big Annual Rec.Gambling Excursion) is an online community of poker
+> enthusiasts that hosts annual live poker gatherings, tournaments, and social
+> events across the United States.
+
+BARGE was founded in 1991 as an offshoot of the `rec.gambling` newsgroup.  BARGE welcomes
+players of all skill levels, from novice to WSOP bracelet winners, and offers a variety of
+tournaments in conventional and unusual poker formats.
+
+## Events
+- [BARGE](https://www.barge.org/barge/): Dates, schedules, registration
+  details, and historical archives (1991–present) for the flagship annual
+  summer gathering in Las Vegas.
+- [EMBARGO](https://www.barge.org/embargo/): Dates, schedules, and registration
+  for the Extraordinary Mid-Winter Big Annual Rec.Gambling Outing held each
+  winter in Las Vegas.
+- [ATLARGE](https://www.barge.org/atlarge/): Dates and registration details for
+  the annual springtime gathering in Atlantic City, New Jersey.
+
+## Poker Rules & Documentation
+- [BARGE Rulebook](https://www.barge.org/rulebook/): Comprehensive rules,
+  dealing procedures for standard games and unusual games.
+
+## Community & Updates
+- [Calendar](https://www.barge.org/calendar): Upcoming dates for all
+  ARG-community events, even ones hosted on other websites.
+- [Blog & Trip Reports](https://www.barge.org/blog): Poker articles, trip reports.
+- [Mailing lists](https://www.barge.org/resources/mailing-lists/) Mailing list links for signups and links.
+- [Resources](https://barge.org/resources): Other information for our community.
