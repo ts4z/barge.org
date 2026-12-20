@@ -17,6 +17,7 @@ aliases:
  - /registration
 cover:
   image: cover.jpg
+  caption: TOC in progress at BARGE 2024.
 menu: events
 ---
 Quick Links for [BARGE 2026]({{< relref "2026/" >}}):

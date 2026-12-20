@@ -5,6 +5,7 @@ date: 2023-11-30
 type: sequential-section
 cover:
   image: cover.jpg
+  caption: Deron Brod abd Peter Secor at the (surprise!) PeterBARGE dinner.
 ---
 
 PeterBARGE was held as a surprise for Peter Secor.  Peter lives in the Bay Area

@@ -5,6 +5,7 @@ date: 2025-08-08
 type: sequential-section
 cover:
   image: cover.jpg
+  caption: Toasting Peter at the PeterBARGE dinner.
 ---
 
 {{< figure src="logo.png" class="floatright40" >}}

@@ -8,6 +8,11 @@ tags:
 date: 2005-09-01
 cover:
   image: cover.jpg
+  caption: >-
+   Don Perry's bustout gift, which he failed to give to anyone by
+   inadvertently winning the main event.  The picture is of rec.gamblers
+   photoshopped into the Last Supper.  Taken from [Andy Hughes'
+   site](http://nevadacasinochips.com/BARGE05.htm).
 ---
 
 In 2005, downtown Las Vegas was again host to BARGE. This time, though, the
@@ -33,8 +38,3 @@ Chuck Weinstock earned the dubious distinction of missing a BARGE for which he
 was the organizer, staying home to help his wife recover from back surgery.
 
 -----
-
-Cover image: Don Perry's bustout gift, which he failed to give to anyone by
-inadvertently winning the main event.  The picture is of rec.gamblers
-photoshopped into the Last Supper.  Taken from [Andy Hughes'
-site](http://nevadacasinochips.com/BARGE05.htm).

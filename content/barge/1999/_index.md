@@ -8,6 +8,10 @@ tags:
 date: 1999-09-01
 cover:
   image: cover.jpg
+  caption: >-
+   Russell Rosenblum and John Harkness at the final table of the
+   No-limit Hold'em Tournament.  Picture from [Andy Hughes'
+   site](http://nevadacasinochips.com/BARGE99.htm).
 ---
 
 BARGE was held at the Orleans this year for the first[^1] time.
@@ -34,6 +38,3 @@ Ferguson and Spencer "Zorak" Sun.
 
 ---
 
-Cover image: Russell Rosenblum and John Harkness at the final table of the
-No-limit Hold'em Tournament.  Picture from [Andy Hughes'
-site](http://nevadacasinochips.com/BARGE99.htm).

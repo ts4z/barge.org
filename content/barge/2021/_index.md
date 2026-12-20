@@ -8,6 +8,9 @@ tags:
 date: 2021-09-01
 cover:
   image: cover.jpg
+  caption: >-
+      Gambomouse, out of quarantine. Cool custom mask by Jeanne.
+      Picture by Ken Kubey.
 aliases:
  - /barge-2021-schedule
  - /barge-2021-baag
@@ -22,7 +25,3 @@ We still played a lot of poker.
 
 [2021 Tournament Structures are archived here](2021_BARGE_Structures.pdf).
 
------
-
-Cover image: Gambomouse, out of quarantine. Cool custom mask by Jeanne.
-Picture by Ken Kubey.

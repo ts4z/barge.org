@@ -8,6 +8,9 @@ tags:
 date: 2010-09-01
 cover:
   image: cover.jpg
+  caption: >-
+    CHORSE tournament in progress.
+    Photo from [Stevan Goldman](https://flickr.com/photos/11064896@N05/4879691717).
 aliases:
  - /barge2010info.html
 ---
@@ -28,6 +31,3 @@ hold'em event ended with Chuck Humphrey victorious, followed by Stephen Winter
 and Len Greenberg.
 
 -----
-
-Cover image: From Stevan Goldman [via
-Flickr](https://flickr.com/photos/11064896@N05/4879691717).

@@ -8,6 +8,7 @@ tags:
 date: 2004-09-01
 cover:
   image: cover.jpg
+  caption: Buttons worn by 2004 virgins.  Pictures provided by Asya Kamsky.
 ---
 
 Binion's again played host to BARGE in 2004. Newly crowned WSOP main event
@@ -22,7 +23,3 @@ event. Dave Fruchter won the ToC-style event. Jim "Bullbert" Bullard
 finished second, Chris "ADB Ploink" Straghalis finished third. Peter
 "Taki" Caldes won the stud shootout. In second place was Sabyl
 Cohen. Perry "The Baiter" Friedman finished in third.
-
------
-
-Cover image: Buttons worn by 2004 virgins.  Pictures provided by Asya Kamsky.

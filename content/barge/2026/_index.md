@@ -14,6 +14,9 @@ summary: >-
 date: 2026-06-01
 cover:
   image: chorse-in-progress.jpg
+  caption: >- 
+      Cover image: CHORSE, our team event, in progress.
+      [Picture from Rodney Chen](https://www.flickr.com/photos/beakertehmuppet/55433328577/in/album-72177720334948368).
 ---
 
 BARGE 2026 was held at [The Orleans Hotel &
@@ -37,8 +40,3 @@ The main event was won by David Heller.
 * [See who registered for BARGE]({{< relref "registrations/" >}})
 * [Event schedule]({{< relref "schedule/" >}})
 * [Tournament structures](2026_BARGE_Structures.pdf)
-
----
-
-Cover image: CHORSE, our team event, in progress.
-[Picture from Rodney Chen](https://www.flickr.com/photos/beakertehmuppet/55433328577/in/album-72177720334948368).

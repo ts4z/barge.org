@@ -8,6 +8,10 @@ tags:
 date: 2001-09-01
 cover:
   image: cover.jpg
+  caption: >-
+   Michael Maurer, Stephan Landrum, and Andy Hughes at one of the
+   final two tables of the TOC.  Picture courtesy of Harry Baldwin, via [Andy's
+   site](http://nevadacasinochips.com/BARGE01.htm).
 ---
 
 In 2001, BARGE was again at Binion's Horseshoe. Events included the NL
@@ -22,6 +26,3 @@ set. Eventual organizer Michael Patterson's first BARGE.
 
 -----
 
-Cover image: Michael Maurer, Stephan Landrum, and Andy Hughes at one of the
-final two tables of the TOC.  Picture courtesy of Harry Baldwin, via [Andy's
-site](http://nevadacasinochips.com/BARGE01.htm).

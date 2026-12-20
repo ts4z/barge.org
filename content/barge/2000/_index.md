@@ -8,6 +8,10 @@ tags:
 date: 2000-09-01
 cover:
   image: cover.jpg
+  caption: >-
+   Ken Kubey's chip animal during the chip castle contest.  [Picture
+   courtesy of Ken Kubey from Andy Hughes'
+   site.](http://nevadacasinochips.com/BARGE00.htm)
 aliases:
   - /barge2kpictures.html
 ---
@@ -45,7 +49,3 @@ the barge.org site in the Internet Archive.](https://web.archive.org/web/2002033
 Unfortunately we don't have the inside of the card.
 
 -----
-
-Cover image: Ken Kubey's chip animal during the chip castle contest.  [Picture
-courtesy of Ken Kubey from Andy Hughes'
-site.](http://nevadacasinochips.com/BARGE00.htm)

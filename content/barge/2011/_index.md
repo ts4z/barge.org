@@ -8,6 +8,9 @@ tags:
 date: 2011-09-01
 cover:
   image: cover.jpg
+  Caption: >-
+   Peter Secor trying to get a word in at the Main Event on Saturday.
+   [Photo by Rodney Chen.](https://flickr.com/photos/beakertehmuppet/albums/72157627468159572/)
 ---
 
 Once again, the entirety of BARGE 2011 occurred at Binion's Casino in beautiful
@@ -36,6 +39,3 @@ This was the last BARGE as organizer for Peter Secor, who continues as
 an honored organizer emeritus.
 
 -----
-
-Cover image: Peter Secor trying to get a word in at the Main Event on Saturday.
-[Photo by Rodney Chen.](https://flickr.com/photos/beakertehmuppet/albums/72157627468159572/)

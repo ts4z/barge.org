@@ -8,6 +8,7 @@ tags:
 date: 2013-09-01
 cover:
   image: BARGE-2013-815x302-1920w.jpg
+  caption: BARGE 2013 group picture.
 aliases:
  - /barge2013info.shtml
 ---
