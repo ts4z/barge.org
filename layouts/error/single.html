@@ -1,0 +1,5 @@
+{{- /* An error page for the web server, in the style of the 404 page:
+       the status code, large.  The status comes from front matter. */ -}}
+{{- define "main" }}
+<div class="not-found">{{ .Params.status }}</div>
+{{- end }}{{/* end main */ -}}
