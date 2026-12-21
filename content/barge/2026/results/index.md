@@ -10,6 +10,7 @@ tags:
  - results
 cover:
   image: logos/barge_2026_logo.png
+  decorative: true
 summary: Complete results for BARGE 2026.
 ---
 

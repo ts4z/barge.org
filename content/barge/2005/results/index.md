@@ -3,6 +3,7 @@ aliases:
 - /barge-2005
 cover:
   image: logos/barge_2005_logo.png
+  decorative: true
 date: 2005-08-01
 draft: false
 summary: Complete results for 2005

@@ -8,6 +8,7 @@ tags:
 date: 2026-11-10
 cover:
   image: logos/embargo_logo_2027.png
+  decorative: true
 summary: >-
   EMBARGO 2027 will be at the Orleans, January 28-30.
 ---

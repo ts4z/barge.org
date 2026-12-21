@@ -11,6 +11,7 @@ params:
   notInMainMenu: true
 cover:
   image: logos/atlarge_v6.png
+  decorative: true
 cascade:
   params:
     assets:

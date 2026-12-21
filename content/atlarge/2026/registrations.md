@@ -8,6 +8,7 @@ tags:
 title: ATLARGE 2026 Registrations
 cover:
   image: logos/atlarge_v6.png
+  decorative: true
 ---
 
 ## Who's coming

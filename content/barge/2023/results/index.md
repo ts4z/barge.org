@@ -3,6 +3,7 @@ aliases:
 - /barge-2023
 cover:
   image: logos/barge_2023_logo.png
+  decorative: true
 date: 2023-08-01
 draft: false
 summary: Complete results for 2023.

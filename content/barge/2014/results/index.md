@@ -4,6 +4,7 @@ aliases:
 - /barge-2014
 cover:
   image: logos/barge_2014_logo.png
+  decorative: true
 date: 2014-08-15
 draft: false
 tags:

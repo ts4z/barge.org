@@ -4,6 +4,7 @@ title: BARGE 2026 Hotel Information
 summary: BARGE rate at the Orleans has expired, but other offers are available.
 cover:
   image: logos/barge_2026_logo.png
+  decorative: true
 date: 2026-06-26
 ---
 

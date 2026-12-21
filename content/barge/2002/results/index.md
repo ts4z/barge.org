@@ -1,6 +1,7 @@
 ---
 cover:
   image: logos/barge_2002_logo.png
+  decorative: true
 date: 2002-09-01
 draft: false
 summary: Complete results for 2002

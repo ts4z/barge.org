@@ -9,6 +9,7 @@ params:
   notInMainMenu: true
 cover:
   image: logos/target.png
+  decorative: true
 ---
 
 TARGET 2025 Cancelled

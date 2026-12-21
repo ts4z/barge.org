@@ -4,6 +4,7 @@ draft: false
 date: 2024-12-02
 cover:
   image: logos/embargo_logo_2025.png
+  decorative: true
 summary: Event schedule for EMBARGO 2025 (which already happened).
 ---
 

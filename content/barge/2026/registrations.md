@@ -8,6 +8,7 @@ tags:
 title: BARGE 2026 Registrations
 cover:
   image: logos/barge_2026_logo.png
+  decorative: true
 ---
 
 ## Who's coming

@@ -4,6 +4,7 @@ aliases:
 - /barge-2013-results
 cover:
   image: logos/barge_2013_logo.png
+  decorative: true
 date: 2013-08-13
 draft: false
 summary: Complete results for 2013

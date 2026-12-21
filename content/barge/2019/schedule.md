@@ -1,6 +1,7 @@
 ---
 cover:
   image: logos/barge_2019_logo.png
+  decorative: true
 date: 2019-06-06
 draft: false
 summary: BARGE 2019 Schedule of Events

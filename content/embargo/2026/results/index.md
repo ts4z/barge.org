@@ -12,6 +12,7 @@ tags:
 summary: Complete results for EMBARGO 2026.
 cover:
   image: logos/embargo_logo_2026.png
+  decorative: true
 ---
 
 {{< tournament

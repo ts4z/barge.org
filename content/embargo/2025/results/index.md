@@ -12,6 +12,7 @@ tags:
 summary: Complete results for EMBARGO 2025.
 cover:
   image: logos/embargo_logo_2025.png
+  decorative: true
 ---
 
 {{< tournament

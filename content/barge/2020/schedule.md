@@ -3,6 +3,7 @@ aliases:
 - /barge-2020-schedule
 cover:
   image: logos/barge_2020_logo.png
+  decorative: true
 date: 2020-07-03
 title: BARGE 2020 Schedule
 summary: Event schedule for BARGE 2020 (which already happened).

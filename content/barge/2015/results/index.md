@@ -3,6 +3,7 @@ aliases:
 - /barge-2015
 cover:
   image: logos/barge_2015_logo.png
+  decorative: true
 date: 2015-08-15
 draft: false
 summary: Complete results for 2015

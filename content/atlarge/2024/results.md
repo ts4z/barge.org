@@ -9,6 +9,7 @@ tags:
 draft: false
 cover:
   image: logos/atlarge_v6.png
+  decorative: true
 ---
 
 Results as reported in Crunch's BAAP database.

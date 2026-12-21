@@ -3,6 +3,7 @@ aliases:
 - /barge-2018
 cover:
   image: logos/barge_2018_logo.png
+  decorative: true
 date: 2018-08-01
 draft: false
 tags:

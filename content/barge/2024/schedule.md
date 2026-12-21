@@ -4,6 +4,7 @@ aliases:
 - /barge/2024-schedule
 cover:
   image: logos/barge_2024_logo.png
+  decorative: true
 date: 2024-07-01
 draft: false
 summary: 2024 Schedule of events.

@@ -11,6 +11,7 @@ tags:
  - results
 cover:
   image: logos/barge_2025_logo.png
+  decorative: true
 ---
 
 {{< tournament

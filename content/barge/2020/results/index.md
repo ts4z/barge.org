@@ -3,6 +3,7 @@ aliases:
 - /barge-2020
 cover:
   image: logos/barge_2020_logo.png
+  decorative: true
 date: 2020-08-01
 draft: false
 summary: Complete results for 2020

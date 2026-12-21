@@ -3,6 +3,7 @@ aliases:
 - /barge2014info.php
 cover:
   image: logos/barge_2014_logo.png
+  decorative: true
 date: 2014-07-15
 draft: false
 summary: 2014 Schedule of events.

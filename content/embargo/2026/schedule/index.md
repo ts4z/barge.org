@@ -6,6 +6,7 @@ aliases:
  - /embargo/2026/sschedule/
 cover:
   image: logos/embargo_logo_2026.png
+  decorative: true
 summary: Event schedule for EMBARGO 2026 (which already happened).
 ---
 

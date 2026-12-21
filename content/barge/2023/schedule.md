@@ -4,6 +4,7 @@ aliases:
 - /barge/2023-schedule
 cover:
   image: logos/barge_2023_logo.png
+  decorative: true
 date: 2023-05-20
 draft: false
 summary: 2023 Schedule of events.

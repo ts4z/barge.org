@@ -7,6 +7,7 @@ aliases:
  - /schedule1
 cover:
   image: logos/embargo_logo_2027.png
+  decorative: true
 summary: Event schedule for EMBARGO 2027 (not available yet).
 params:
   noDate: true

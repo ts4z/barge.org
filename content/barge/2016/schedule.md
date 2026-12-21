@@ -1,6 +1,7 @@
 ---
 cover:
   image: logos/barge_2016_logo.png
+  decorative: true
 date: 2016-08-16
 draft: false
 summary: 2016 Schedule of events.

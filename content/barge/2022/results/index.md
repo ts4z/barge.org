@@ -3,6 +3,7 @@ aliases:
 - /barge-2022
 cover:
   image: logos/barge_2022_logo.png
+  decorative: true
 date: 2022-08-01
 draft: false
 summary: Complete results for 2022

@@ -9,6 +9,7 @@ tags:
 title: BARGE 2000 Results
 cover:
   image: logos/barge_2000_logo.png
+  decorative: true
 aliases:
  - /barge/results/2000
 ---

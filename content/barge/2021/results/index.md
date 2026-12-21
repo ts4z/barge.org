@@ -3,6 +3,7 @@ aliases:
 - /barge-2021
 cover:
   image: logos/barge_2021_logo.png
+  decorative: true
 date: 2021-08-01
 draft: false
 summary: Complete results for 2021

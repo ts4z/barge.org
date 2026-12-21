@@ -5,6 +5,7 @@ date: 2026-12-14
 author: Rich Bremer
 cover:
   image: logos/embargo_logo_2027.png
+  decorative: true
 summary: Discount rates on rooms at the Orleans. Book before December 28!
 ---
 
