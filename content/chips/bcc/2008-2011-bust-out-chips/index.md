@@ -5,7 +5,7 @@ large: BCC_2008_2011_47mm_chips.png
 pdf: BCC_2008_2011_47mm_chips.pdf
 cover:
   image: BCC_2008_2011_47mm_details.png
-  description: 2008 BCC Bounty chip.
+  caption: 2008 BCC Bounty chip.
 tags:
  - 2008
  - 2009
