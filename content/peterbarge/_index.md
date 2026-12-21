@@ -6,6 +6,7 @@ params:
   notInMainMenu: true
 cover:
   image: logos/peterbarge_logo.png
+  decorative: true
 ---
 
 PeterBARGE was a semi-private event held in the Bay Area in honor of Peter

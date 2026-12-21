@@ -8,6 +8,7 @@ tags:
  - results
 cover:
   image: logos/peterbarge_logo.png
+  decorative: true
 ---
 
 {{< year-results section="/peterbarge" >}}

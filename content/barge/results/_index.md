@@ -10,6 +10,7 @@ tags:
  - results
 cover:
   image: logos/barge_v2.png
+  decorative: true
 ---
 
 We didn't track results well before 2001.  We believe the 2000 results are

@@ -4,6 +4,7 @@ draft: false
 type: title-gallery # hides prev/next links
 cover:
   image: cover.png
+  decorative: true
 ---
 
 {{< subdirs ofPage=/chips/gallery >}}

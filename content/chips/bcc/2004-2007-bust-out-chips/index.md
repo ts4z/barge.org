@@ -5,6 +5,7 @@ large: BCC_2004_2007_octagons.png
 pdf: BCC_2004_2007_octagons.pdf
 cover:
   image: BCC_2004_2007_octagons_details.png
+  caption: 2004 BCC bust-out bounty chip.
 tags:
  - 2004
  - 2005

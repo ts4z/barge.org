@@ -8,6 +8,7 @@ tags:
  - results
 cover:
   image: logos/atlarge_v6.png
+  decorative: true
 ---
 
 We have most results for most ATLARGE events. We are missing results for 2000

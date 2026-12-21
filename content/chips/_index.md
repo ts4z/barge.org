@@ -14,6 +14,7 @@ aliases:
 type: directory
 cover:
   image: cover.png
+  decorative: true
 params:
   notInMainMenu: true
 ---

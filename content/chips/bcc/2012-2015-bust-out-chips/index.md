@@ -5,6 +5,7 @@ large: BCC_2012_2015_39mm_chips.png
 pdf: BCC_2012_2015_39mm_chips.pdf
 cover:
   image: BCC_2012_2015_39mm_details.png
+  caption: 2012 BCC bust-out bounty chip.
 tags:
  - 2012
  - 2013
