@@ -8,6 +8,7 @@ tags:
 date: 2023-03-01
 cover:
   image: cover.jpg
+  description: Vernon Donk keeps watch over his chips.
 summary: EMBARGO 2023 was at Resorts World Hotel and Casino in Las Vegas, Feb 9-11, 2023.
 ---
 EMBARGO 2023 was held at Resorts World Hotel and Casino in Las Vegas,
