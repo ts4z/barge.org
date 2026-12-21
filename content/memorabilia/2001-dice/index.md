@@ -9,6 +9,7 @@ tags:
  - yo
 cover:
   image: IMG_6432.jpg
+  caption: BARGE craps dice.
 summary: Dice made for the 11th BARGE in 2001.
 ---
 
