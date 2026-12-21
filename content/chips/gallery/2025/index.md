@@ -6,7 +6,7 @@ large: barge_2025.png
 pdf: barge_2025.pdf
 cover:
   image: barge_2025_detail.png
-  cover: Black 100 steel nuts chip.
+  caption: Black 100 steel nuts chip.
 tags:
  - 2025
  - chips
