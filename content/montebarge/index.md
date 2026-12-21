@@ -3,6 +3,7 @@ title: MonteBARGE
 date: 2019-09-29
 cover:
  image: cover.jpg
+ caption: Group picture. Genuine Monte in the center.
 summary: >-
   In 2019, Monte Christensen was unable to attend BARGE due to illness.  So, a
   number of folks decided to take BARGE to him as a surprise party!
