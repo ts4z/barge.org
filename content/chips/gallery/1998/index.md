@@ -3,6 +3,7 @@ title: "1998: No Suck Outs"
 type: chip-gallery
 cover:
  image: barge_1998_detail.png
+ caption: Blue chip from the "No Suck Outs" set.
 large: barge_1998.png
 pdf: barge_1998.pdf
 aliases:

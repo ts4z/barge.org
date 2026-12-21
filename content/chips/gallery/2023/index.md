@@ -6,6 +6,7 @@ large: barge_2023.png
 pdf: barge_2023.pdf
 cover:
   image: barge_2023_detail.png
+  caption: Green "Christmas" duck chip.
 tags:
  - 2023
  - chips

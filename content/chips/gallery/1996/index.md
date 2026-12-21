@@ -3,6 +3,7 @@ title: "1996: Horeseshoe + Presto"
 type: chip-gallery
 cover:
  image: barge_1996_detail.png
+ caption: Brown chip from the 1996 set.
 large: barge_1996.png
 pdf: barge_1996.pdf
 aliases:

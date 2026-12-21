@@ -7,6 +7,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_xxv_detail.png
+  caption: Red chip to celebrate the the 25th BARGE.
 large: barge_xxv.png
 pdf: barge_xxv.pdf
 summary: >-

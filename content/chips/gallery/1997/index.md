@@ -3,6 +3,7 @@ title: "1997: BARGE Champions"
 type: chip-gallery
 cover:
  image: barge_1997_detail.png
+ caption: Red chip featuring Steve Jacobs.
 large: barge_1997.png
 pdf: barge_1997.pdf
 aliases:

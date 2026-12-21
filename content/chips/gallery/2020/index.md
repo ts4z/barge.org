@@ -5,6 +5,7 @@ large: barge_2020.png
 pdf: barge_2020.pdf
 cover:
   image: barge_2020_detail.png
+  caption: Orange 77/Palm trees chip.
 tags:
  - scottro
  - chips

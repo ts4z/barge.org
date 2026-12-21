@@ -11,6 +11,8 @@ tags:
 type: chip-gallery
 cover:
     image: barge_2000_detail.png
+    caption: >-
+        "Zorak" appearsr on the blue chip.
 large: barge_2000.png
 pdf: barge_2000.pdf
 summary: >-

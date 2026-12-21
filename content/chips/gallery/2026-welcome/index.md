@@ -4,6 +4,7 @@ type: chip-gallery
 cover:
   image: 2026_welcome_cyan_detail.png
   # image: 2026_welcome_green_detail.png
+  caption: Cyan spiral/squirrel welcome chip.
 large: 2026_welcome.png
 pdf: 2026_welcome.pdf
 summary: >-

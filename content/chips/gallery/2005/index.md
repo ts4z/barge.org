@@ -2,6 +2,7 @@
 pdf: barge_2005.pdf
 cover:
   image: barge_2005_detail.png
+  caption: Green chip depicting Binion's Horseshoe.
 title: "2005: Las Vegas Neon"
 tags:
  - 2005

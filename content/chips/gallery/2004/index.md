@@ -8,6 +8,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_2004_detail.png
+  caption: Blue chip featuring Chris "Jesus" Ferguson building a very tall chip castle.
 large: barge_2004.png
 aliases:
  - /chips/chips/2001-2011-chips/2004-chips/

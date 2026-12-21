@@ -5,6 +5,7 @@ large: barge_2021.png
 pdf: barge_2021.pdf
 cover:
   image: barge_2021_detail.png
+  caption: Grey "asterisk" chip featuring Roger Maris.
 tags:
  - 2021
  - chips

@@ -2,6 +2,7 @@
 pdf: barge_2006.pdf
 cover:
   image: barge_2006_detail.png
+  caption: White "Big Al" chip from the set.
 title: "2006: Memorial Chips and Don \"Gump\" Images "
 tags:
  - 2006

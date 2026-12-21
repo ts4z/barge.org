@@ -8,6 +8,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_2016_detail.png
+  caption: Pink queen Chess Chip.
 large: barge_2016.png
 pdf: barge_2016.pdf
 aliases:

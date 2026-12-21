@@ -2,6 +2,7 @@
 pdf: barge_2008.pdf
 cover:
   image: barge_2008_detail.png
+  caption: Yellow chip from the "Pickle Magic" set.
 title: "2008: Pickle Magic"
 tags:
  - 2008

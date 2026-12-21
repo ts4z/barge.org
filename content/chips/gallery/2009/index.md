@@ -2,6 +2,7 @@
 pdf: barge_2009.pdf
 cover:
   image: barge_2009_detail.png
+  caption: White chip from the IRC Poker set.
 title: "2009: IRC Poker"
 tags:
  - 2009

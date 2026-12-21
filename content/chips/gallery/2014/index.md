@@ -7,6 +7,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_2014_detail.png
+  caption: Pink "Positive EV" chip from the set.
 large: barge_2014.png
 pdf: barge_2014.pdf
 aliases:

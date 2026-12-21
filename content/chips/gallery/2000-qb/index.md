@@ -7,6 +7,7 @@ tags:
 type: chip-gallery
 cover:
  image: barge_QB2000_detail.png
+ caption: QB's Red chip for the 2000 set.
 large: barge_QB2000.png
 pdf: barge_QB2000.pdf
 aliases:

@@ -10,6 +10,7 @@ large: barge_2017.png
 pdf: barge_2017.pdf
 cover:
   image: barge_2017_detail.png
+  caption: Red "violin" chip from the set.
 aliases:
  - /chips/chips/2012-2019-chips/2017-chips/
  - /chips/chips/gallery/2017/

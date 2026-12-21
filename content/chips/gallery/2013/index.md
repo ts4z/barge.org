@@ -7,6 +7,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_2013_detail.png
+  caption: Red "Foldem Switches Beverages" chip from the set.
 large: barge_2013.png
 pdf: barge_2013.pdf
 aliases:

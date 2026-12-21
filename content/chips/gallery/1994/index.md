@@ -6,6 +6,7 @@ tags:
 type: chip-gallery
 cover:
  image: barge_1994_detail.png
+ caption: Blue chip from the 1994 set.
 large: barge_1994.png
 pdf: barge_1994.pdf
 aliases:

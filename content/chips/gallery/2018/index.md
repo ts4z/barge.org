@@ -9,6 +9,7 @@ pdf: barge_2018.pdf
 large: barge_2018.png
 cover:
   image: barge_2018_detail.png
+  caption: Pink "Psychology" chip.
 aliases:
  - /chips/chips/2012-2019-chips/2018-chips/
  - /chips/chip-sets/bcc-chips-by-michael-brennan-2012-2019/2018-chips 

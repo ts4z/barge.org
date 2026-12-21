@@ -7,7 +7,8 @@ tags:
  - bcc
 type: chip-gallery
 cover:
-    image: barge_2003_detail.png
+ image: barge_2003_detail.png
+ caption: Yellow chip borrowing from Michelangelo from the 2003 set.
 large: barge_2003.png
 aliases:
  - /chips/chips/2001-2011-chips/2003-chips/

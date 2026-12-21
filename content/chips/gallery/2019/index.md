@@ -6,6 +6,7 @@ large: barge_2019.png
 pdf: barge_2019.pdf
 cover:
   image: barge_2019_detail.png
+  caption: Red "Irish Coffee" chip.
 aliases:
  - /chips/chips/2012-2019-chips/2019-chips/
 tags:

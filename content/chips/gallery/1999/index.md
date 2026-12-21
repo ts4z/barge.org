@@ -3,6 +3,7 @@ title: "1999: Fish"
 type: chip-gallery
 cover:
  image: barge_1999_detail.png
+ caption: Red chip from the "Fish" set.
 large: barge_1999.png
 pdf: barge_1999.pdf
 aliases:

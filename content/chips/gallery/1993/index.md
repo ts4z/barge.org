@@ -6,6 +6,7 @@ tags:
  - chips
 cover:
  image: barge_1993_detail.png
+ caption: Green chip from the 1993 set.
 large: barge_1993.png
 pdf: barge_1993.pdf
 aliases:
@@ -41,4 +42,3 @@ somewhat due to being mangled by various Usenet archviers).
 
 Photo of the green chip at the top and the complete 7-chip set provided by Bob
 Herlien.
-

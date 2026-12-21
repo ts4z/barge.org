@@ -7,6 +7,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_2015_detail.png
+  caption: Orange "Cherry" chip.
 large: barge_2015.png
 pdf: barge_2015.pdf
 aliases:

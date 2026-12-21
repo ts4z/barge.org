@@ -3,6 +3,7 @@ title: "1995: Presto! for Blackjack and Poker"
 type: chip-gallery
 cover:
  image: barge_1995_detail.png
+ caption: Blue chip from the 1995 set.
 large: barge_1995.png
 pdf: barge_1995.pdf
 aliases:

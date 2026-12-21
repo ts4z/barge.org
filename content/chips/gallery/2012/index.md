@@ -8,6 +8,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_2012_detail.png
+  caption: Blue "True Enlightenment" chip.
 large: barge_2012.png
 pdf: barge_2012.pdf
 aliases:

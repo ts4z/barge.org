@@ -8,6 +8,7 @@ tags:
 type: chip-gallery
 cover:
   image: barge_welcome_detail.png
+  caption: Red "Welcome" chip.
 large: barge_welcome.png
 pdf: barge_welcome.pdf
 summary: >-

@@ -5,6 +5,7 @@ large: barge_2024.png
 pdf: barge_2024.pdf
 cover:
   image: barge_2024_detail.png
+  caption: Lavender chip featuring Vernon Donk.
 tags:
  - 2024
  - chips

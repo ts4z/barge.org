@@ -7,6 +7,7 @@ tags:
 type: chip-gallery
 cover:
     image: barge_2002_detail.png
+    caption: Brown chip from the "Rocks" set.
 large: barge_2002.png
 pdf: barge_2002.pdf
 aliases:

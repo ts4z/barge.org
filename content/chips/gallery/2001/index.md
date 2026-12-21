@@ -8,6 +8,7 @@ tags:
 type: chip-gallery
 cover:
     image: barge_2001_detail.png
+    caption: Red chip depicting a liftoff.
 large: barge_2001.png
 aliases:
  - /chips/chips/2001-2011-chips/2001-chips/

@@ -5,6 +5,7 @@ large: barge_2022.png
 pdf: barge_2022.pdf
 cover:
   image: barge_2022_detail.png
+  caption: White "HORSE" chip.
 tags:
  - 2022
  - chips

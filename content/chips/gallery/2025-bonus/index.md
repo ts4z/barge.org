@@ -8,6 +8,7 @@ tags:
 type: chip-gallery
 cover:
   image: 2025_bonus_chip_detail.png
+  caption: Blue "Big Al" chip given to BARGE attendees.
 large: 2025_bonus_chip.png
 pdf: 2025_bonus_chip.pdf
 summary: >-

@@ -5,6 +5,7 @@ large: barge_2026.png
 pdf: barge_2026.pdf
 cover:
   image: barge_2026_detail.png
+  caption: Blue 25K blue whale chip.
 tags:
  - 2026
  - chips
