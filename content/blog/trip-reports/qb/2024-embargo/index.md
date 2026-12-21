@@ -11,6 +11,7 @@ tags:
 summary: My 12th EMBARGO.  "Montana!"
 cover:
   image: qb.jpg
+  caption: QB at EMBARGO 2024.
 ---
 My 12th EMBARGO.  "Montana!"
 

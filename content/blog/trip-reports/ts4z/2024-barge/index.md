@@ -11,6 +11,7 @@ tags:
 summary: Thanks for the money.
 cover:
   image: ts4z.jpg
+  caption: Tim at the BARGE 2024 main event.
 ---
 
 {{< as-seen-on-the-barge-list >}}

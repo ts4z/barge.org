@@ -13,6 +13,7 @@ summary: >-
   "It feels very BARGEy right now."
 cover:
   image: qb.jpg
+  caption: QB and GamboMouse at BARGE 2025.
 ---
 
 {{< as-seen-on-the-barge-list >}}

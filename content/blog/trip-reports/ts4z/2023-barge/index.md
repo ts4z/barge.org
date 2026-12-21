@@ -11,6 +11,7 @@ tags:
 summary: Space Dust.
 cover:
   image: cover.jpg
+  caption: Tim in a cash game at BARGE 2023.
 ---
 
 {{< as-seen-on-the-barge-list >}}

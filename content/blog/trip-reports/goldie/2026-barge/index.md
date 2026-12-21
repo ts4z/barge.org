@@ -12,6 +12,7 @@ summary: >-
  "[A]fter years and years and countless hours of poker I find that the dinners and just hanging out is most important to me than poker."
 cover:
   image: goldie.jpg
+  caption: Goldie at BARGE 2026.
 ---
 {{< as-seen-on-the-barge-list >}}
 

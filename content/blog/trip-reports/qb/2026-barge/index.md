@@ -13,6 +13,7 @@ summary: >-
   "To Peter!"
 cover:
   image: gambomouse.jpg
+  caption: GamboMouse at BARGE 2026.
 ---
 
 {{< as-seen-on-the-barge-list >}}
