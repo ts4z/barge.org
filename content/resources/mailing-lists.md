@@ -5,6 +5,8 @@ aliases:
  - /mailing-lists
  - /mailman/private/barge
  - /contact
+ - /pipermail/barge-announce
+ - /pipermail/barge
 tags:
  - lists
 weight: -10
