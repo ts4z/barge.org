@@ -1,6 +1,8 @@
 ---
 title: BARGE Tournament Structures
 type: default
+params:
+  notInMainMenu: true
 ---
 
 In general, we try to list the tournament structures in the event page, since
