@@ -8,6 +8,7 @@ date: 2021-02-01
 draft: false
 aliases:
  - /embargo-2021
+ - /embargo/results/2021
 ---
 
 (Note: As EMBARGO 2021 was conducted online, there were no cash buyins for any

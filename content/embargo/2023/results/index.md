@@ -8,6 +8,7 @@ date: 2023-02-01
 draft: false
 aliases:
  - /embargo-2023
+ - /embargo/results/2023
 summary: Complete results for EMBARGO 2023.
 ---
 

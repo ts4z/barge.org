@@ -7,6 +7,8 @@ tags:
 - "2013"
 - results
 draft: false
+aliases:
+- /atlarge/results/2013
 ---
 
 Results as reported in Crunch's BAAP database.

@@ -5,6 +5,7 @@ title: BARGE 2025 Results
 aliases:
  - /barge-2025
  - /2025/results
+ - /barge/results/2025
 tags:
  - barge
  - 2025

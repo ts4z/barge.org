@@ -7,6 +7,8 @@ tags:
 - "2020"
 - results
 draft: false
+aliases:
+- /atlarge/results/2020
 ---
 
 This event was hosted on [Craft Poker](https://www.craftpoker.com/).  All

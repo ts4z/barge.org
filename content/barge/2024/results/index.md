@@ -1,6 +1,7 @@
 ---
 aliases:
 - /barge-2024
+- /barge/results/2024
 cover:
   image: logos/barge_2024_logo.png
   decorative: true

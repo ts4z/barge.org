@@ -10,6 +10,8 @@ tags:
 - 2002
 - results
 title: BARGE 2002 Results
+aliases:
+- /barge/results/2002
 ---
 
 (Some of the event dates here are unexpected.  No events are scheduled for

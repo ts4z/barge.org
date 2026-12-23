@@ -5,6 +5,7 @@ date: 2015-02-07
 draft: false
 aliases:
  - /embargo-2015
+ - /embargo/results/2015
 tags:
  - embargo
  - 2015

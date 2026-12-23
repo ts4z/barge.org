@@ -1,6 +1,7 @@
 ---
 aliases:
 - /barge-2022
+- /barge/results/2022
 cover:
   image: logos/barge_2022_logo.png
   decorative: true

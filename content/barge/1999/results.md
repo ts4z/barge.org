@@ -7,6 +7,8 @@ tags:
 - 1999
 - results
 title: BARGE 1999 Results
+aliases:
+- /barge/results/1999
 ---
 
 We do not have complete results for BARGE 1999.

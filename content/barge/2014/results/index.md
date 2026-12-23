@@ -2,6 +2,7 @@
 Summary: Complete results for BARGE 2014.
 aliases:
 - /barge-2014
+- /barge/results/2014
 cover:
   image: logos/barge_2014_logo.png
   decorative: true

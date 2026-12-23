@@ -4,6 +4,7 @@ title: BARGE 2026 Results
 aliases:
  - /barge-2026
  - /2026/results
+ - /barge/results/2026
 tags:
  - barge
  - 2026

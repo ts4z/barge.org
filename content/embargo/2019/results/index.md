@@ -9,6 +9,7 @@ date: 2019-02-01
 draft: false
 aliases:
  - /embargo-2019
+ - /embargo/results/2019
 ---
 
 

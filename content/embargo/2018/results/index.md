@@ -4,6 +4,7 @@ date: 2018-02-01
 draft: false
 aliases:
  - /embargo-2018
+ - /embargo/results/2018
 tags:
  - 2018
  - embargo

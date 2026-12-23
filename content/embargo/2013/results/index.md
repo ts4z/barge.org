@@ -5,6 +5,7 @@ date: 2013-02-01
 draft: false
 aliases:
  - /embargo-2013
+ - /embargo/results/2013
 tags:
  - embargo
  - 2013

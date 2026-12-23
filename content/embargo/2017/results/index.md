@@ -5,6 +5,7 @@ date: 2017-02-01
 draft: false
 aliases:
  - /embargo-2017
+ - /embargo/results/2017
 tags:
  - 2017
  - embargo

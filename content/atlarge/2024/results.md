@@ -10,6 +10,8 @@ draft: false
 cover:
   image: logos/atlarge_v6.png
   decorative: true
+aliases:
+- /atlarge/results/2024
 ---
 
 Results as reported in Crunch's BAAP database.

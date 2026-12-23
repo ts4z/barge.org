@@ -1,6 +1,7 @@
 ---
 aliases:
 - /barge-2011
+- /barge/results/2011
 cover:
   image: logos/barge_2011_logo.png
   decorative: true
