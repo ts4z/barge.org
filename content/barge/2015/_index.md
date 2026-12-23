@@ -14,7 +14,6 @@ cover:
    tournament.
 summary: This year's expanded BARGE was held at Binion's Casino.
 aliases:
- - /barge2015info.php
  - /barge2015info
 ---
 
