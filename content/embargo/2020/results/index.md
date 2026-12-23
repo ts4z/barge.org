@@ -5,6 +5,7 @@ date: 2020-02-01
 draft: false
 aliases:
  - /embargo-2020
+ - /embargo/results/2020
 tags:
  - 2020
  - embargo
