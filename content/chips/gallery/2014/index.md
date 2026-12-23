@@ -84,10 +84,10 @@ allow. I went to my first ATLARGE in March and there I met Stephen Jacobs there
 who is an ATLARGE regular. I am sure you will agree that Stephen bears a
 significant resemblance to Albert in this photo; you might not have realized it
 was Stephen. I am grateful to him and his friend &#8220;Gleny&#8221; (of
-[www.gleny.com](https://web.archive.org/web/20140514030812/http://www.gleny.com/)
+[www.gleny.com](https://web.archive.org/web/20140514030812/http://www.gleny.com/))
 who made several photographs for us to use. I am also grateful to Second Life
 Bikes
-([www.secondlifebikes.org](https://web.archive.org/web/20140514030812/http://www.secondlifebikes.org/)
+([www.secondlifebikes.org](https://web.archive.org/web/20140514030812/http://www.secondlifebikes.org/))
 who loaned them a vintage bicycle for this project. Please check out Second
 Life Bikes. They are doing great things in Asbury Park, New Jersey and inspired
 me to begin volunteering at Lucky Bikes, an organization with a similar mission
