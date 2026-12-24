@@ -1,4 +1,4 @@
-// Falling snow, drawn on a canvas over the page.  It never intercepts clicks.
+// Falling snow, drawn on a canvas behind the text and pictures.
 // layouts/_partials/extend_head.html decides which pages get it, and when.
 (() => {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -8,7 +8,7 @@
 
   canvas.setAttribute("aria-hidden", "true");
   canvas.style.cssText =
-    "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1000";
+    "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1";
 
   // U+FE0E asks for plain text; otherwise some devices draw a color emoji,
   // which would ignore our fill color.
