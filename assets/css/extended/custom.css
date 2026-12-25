@@ -106,7 +106,7 @@ body {
   align: center;
 }
 
-/* Hide the images by default */
+/* Hide all the images but the first; the script takes over from there */
 .slideshow-slide {
   display: none;
   object-fit: cover;
@@ -114,6 +114,10 @@ body {
   max-width: 100%;
   height: 200px;
   padding: 5px;
+}
+
+.slideshow-slide:first-child {
+  display: block;
 }
 
 /* Next & previous buttons */

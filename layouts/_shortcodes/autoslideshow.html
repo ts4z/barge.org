@@ -1,33 +1,21 @@
 {{- /* Automatic slideshow carousel bit.
 
-If you use this, you must also arrange to have the autoslideshow-js shortcode
-invoked on the same page once.  */ -}}
+  resourcePattern   the images to show, under assets/
+  time              milliseconds per slide (default 5000)
+  delay             milliseconds to wait before starting (default is random)
 
-{{ $classID := hash.FNV32a .Params.resourcePattern }}
+The script is assets/js/autoslideshow.js.  extend_head.html loads it on any page
+that uses this shortcode.  Without it, only the first slide shows. */ -}}
 
-<div class="slideshow-container">
+<div class="slideshow-container" data-interval="{{ .Get "time" | default 5000 }}"{{ with .Get "delay" }} data-delay="{{ . }}"{{ end }}>
   {{ range resources.Match (.Get "resourcePattern") }}
-    <div class="slideshow-slide ss{{- $classID }} ss-fade">
+    <div class="slideshow-slide ss-fade">
       {{ $img := .Process "fill 350x200" }}
       <img loading="lazy" width="350" height="200" src="{{- $img.RelPermalink -}}" alt="Candid shot at BARGE">
     </div>
   {{ end }}
   
-  <!-- Next and previous buttons -->
-  <button type="button" class="ss-ctrl ss-prev" aria-label="Previous photo" onclick="stepSlide('ss{{- $classID -}}', -1)">&#10094;</button>
-  <button type="button" class="ss-ctrl ss-next" aria-label="Next photo" onclick="stepSlide('ss{{- $classID -}}', 1)">&#10095;</button>
-
-  <script> initSlides("ss{{- $classID -}}",
-            {{- if .Params.time -}}
-              {{- .Params.time -}}
-            {{- else -}}
-               5000
-            {{- end -}},
-            {{- if .Params.delay -}}
-              {{- .Params.delay -}}
-            {{- else -}}
-              Math.floor(Math.random() * 1000)
-            {{- end -}}
-           );
-  </script>
+  <!-- Previous and next buttons; the script unhides them -->
+  <button type="button" class="ss-ctrl ss-prev" aria-label="Previous photo" data-step="-1" hidden>&#10094;</button>
+  <button type="button" class="ss-ctrl ss-next" aria-label="Next photo" data-step="1" hidden>&#10095;</button>
 </div>
