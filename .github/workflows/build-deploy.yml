@@ -39,14 +39,47 @@ jobs:
           hugo-version: 0.170.0
       - name: build site with hugo
         run: hugo --printPathWarnings --panicOnWarning --environment production
-      - name: rsync 'public' to production host
+      - name: deploy to production host
         if: ${{ github.ref == 'refs/heads/main' }}
-        uses: burnett01/rsync-deployments@7.0.1
-        with:
-          path: public/
-          remote_host: ${{ secrets.HOST }}
-          remote_key: ${{ secrets.SSH_KEY }}
-          remote_path: /var/www/newbarge/
-          remote_port: ${{ secrets.PORT }}
-          remote_user: ${{ secrets.USERNAME }}
-          switches: -avzr --delete --exclude=".??*,*~"
+        # Pages that are already open or cached keep asking for the assets they
+        # were built with, so don't delete old fingerprinted files right away.
+        # Their names are never reused, so old and new can sit side by side.
+        env:
+          HOST: ${{ secrets.HOST }}
+          PORT: ${{ secrets.PORT }}
+          USERNAME: ${{ secrets.USERNAME }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          REMOTE_DIR: /var/www/newbarge
+          KEEP_DAYS: 30
+        run: |
+          key="$RUNNER_TEMP/deploy_key"
+          trap 'rm -f "$key"' EXIT
+          (umask 077; printf '%s\n' "$SSH_KEY" > "$key")
+          ssh="ssh -i $key -p ${PORT:-22} -o IdentitiesOnly=yes -o BatchMode=yes"
+          ssh="$ssh -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts"
+          remote="$USERNAME@$HOST"
+
+          # Date everything in this build now, so that on the server, a file's
+          # age says how long ago a build last used it.
+          find public -type f -exec touch {} +
+
+          echo "::group::Add new assets; leave the pages alone and delete nothing"
+          rsync -avz -e "$ssh" --exclude='*~' --exclude='*.html' --exclude='*.xml' \
+            public/ "$remote:$REMOTE_DIR/"
+          echo "::endgroup::"
+
+          # P protects files on the server from --delete.
+          echo "::group::Update pages; delete what is gone, except fingerprinted files"
+          rsync -avz -e "$ssh" --exclude='*~' --delete-after --delay-updates \
+            --filter='P *_hu_*' --filter='P /js/*.js' --filter='P /assets/css/*.css' \
+            public/ "$remote:$REMOTE_DIR/"
+          echo "::endgroup::"
+
+          # The new site is live by now, so don't fail the deploy over this.
+          echo "::group::Delete fingerprinted files unused for $KEEP_DAYS days"
+          $ssh "$remote" "find '$REMOTE_DIR' -type f \
+              \( -name '*_hu_*' -o -path '$REMOTE_DIR/js/*.js' \
+                 -o -path '$REMOTE_DIR/assets/css/*.css' \) \
+              -mtime +$KEEP_DAYS -print -delete" ||
+            echo "::warning::Could not delete old fingerprinted files"
+          echo "::endgroup::"
