@@ -1,5 +1,13 @@
-{{- /* An error page for the web server, in the style of the 404 page:
-       the status code, large.  The status comes from front matter. */ -}}
+{{- /* An error page for the web server, in the style of the theme's 404 page:
+       the status code, large, and then the page's text, if it has any.  The
+       status comes from front matter. */ -}}
 {{- define "main" }}
-<div class="not-found">{{ .Params.status }}</div>
+<div class="error-page">
+  <div class="not-found">{{ .Params.status }}</div>
+  {{- with .Content }}
+  <div class="post-content md-content">
+    {{ . }}
+  </div>
+  {{- end }}
+</div>
 {{- end }}{{/* end main */ -}}

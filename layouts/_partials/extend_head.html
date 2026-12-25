@@ -1,8 +1,7 @@
 {{- /*
 Decorations that move around behind the page.  At most one script per page:
 
-- Error pages have their own.  Pages for the web server name theirs in front
-  matter, as "script"; the 404 page has no front matter, so it's named here.
+- Error pages name their own in front matter, as "script".
 
 - Other pages get falling snow, on sites built from December 20 through
   January 2 (Las Vegas time), but never In Memoriam.  CI rebuilds the site just
@@ -19,9 +18,7 @@ and shares it between pages, so it can't reliably tell them apart.
 {{- $snowSeason := or (ge $monthDay 1220) (le $monthDay 102) }}
 {{- $memoriam := or (eq .Section "in-memoriam") (eq .Type "memoriam") }}
 {{- $script := "" }}
-{{- if eq .Kind "404" }}
-{{- $script = "js/not-found.js" }}
-{{- else if .Params.servedAtAnyPath }}
+{{- if .Params.servedAtAnyPath }}
 {{- $script = .Params.script }}
 {{- else if and $snowSeason (not $memoriam) }}
 {{- $script = "js/snow.js" }}

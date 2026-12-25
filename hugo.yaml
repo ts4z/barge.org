@@ -15,6 +15,7 @@ security:
   allowContent: ['! ^text/org$']
 sectionPagesMenu: main
 enableRobotsTXT: true
+disableKinds: ["404"]   # we make our own; see content/404.md
 relativeURLS: true
 taxonomies:
   tag: tags
