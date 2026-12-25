@@ -17,6 +17,8 @@ const blackSuit = (emoji) => (ctx, radius, dark) => {
 // U+FE0F asks for the color emoji and not the plain text versions.
 const colorPlz = (emoji) => emoji + "\uFE0F";
 
+const cocktails = ["🍺", "🥃", "🍸", "🍹"];
+
 bounce([
   [blackSuit(colorPlz("♠"))],
   [colorPlz("♥")],
@@ -25,4 +27,7 @@ bounce([
   ["🃏"],
   ["🐟"],
   ["🍀"],
-]);
+], {
+  rare: cocktails[Math.floor(Math.random()*cocktails.length)],
+  rareChance: 0.7,
+});
