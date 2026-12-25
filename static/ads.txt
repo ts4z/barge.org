@@ -1,0 +1,2 @@
+# BARGE.org does not sell ads.  No one is authorized to sell ads on this site.
+placeholder.example.com, placeholder, DIRECT, placeholder
