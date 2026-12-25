@@ -109,16 +109,23 @@ export function bounce(kinds, { rare, rareChance = 0 } = {}) {
     b.spin -= (2 * grip) / (b.mass * rb);
   };
 
+  // The edge of the window, in direction (nx, ny), is just something too heavy
+  // to budge.  It grips too, so spin changes the angle of the bounce, and the
+  // angle changes the spin.
+  const hitWall = (b, nx, ny) =>
+    collide(b, {
+      x: b.x + nx, y: b.y + ny, vx: 0, vy: 0, spin: 0, radius: 0, mass: Infinity,
+    });
+
   const move = (seconds) => {
     for (const b of bodies) {
       b.x += b.vx * seconds;
       b.y += b.vy * seconds;
       b.angle += b.spin * seconds;
-      // Bounce off the edges of the window like light off a mirror.
-      if (b.x < b.radius) b.vx = Math.abs(b.vx);
-      if (b.x > width - b.radius) b.vx = -Math.abs(b.vx);
-      if (b.y < b.radius) b.vy = Math.abs(b.vy);
-      if (b.y > height - b.radius) b.vy = -Math.abs(b.vy);
+      if (b.x < b.radius) hitWall(b, -1, 0);
+      if (b.x > width - b.radius) hitWall(b, 1, 0);
+      if (b.y < b.radius) hitWall(b, 0, -1);
+      if (b.y > height - b.radius) hitWall(b, 0, 1);
       // The window may have shrunk.
       b.x = Math.max(b.radius, Math.min(width - b.radius, b.x));
       b.y = Math.max(b.radius, Math.min(height - b.radius, b.y));
