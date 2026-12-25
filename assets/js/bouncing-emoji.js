@@ -181,3 +181,13 @@ export function bounce(kinds, { rare, rareChance = 0 } = {}) {
   reducedMotion.addEventListener("change", start);
   start();
 }
+
+export function colorPlz(emoji) {
+  return emoji + "\uFE0F";
+}
+
+export function dei(emojis) {
+  const tones = ["", "🏻", "🏼", "🏽", "🏾", "🏿"];
+  const genders = ["", "\u200D♀\uFE0F", "\u200D♂\uFE0F"];
+  return emojis.flatMap(emoji => genders.flatMap((g) => tones.map((t) => emoji + t + g)));
+}
