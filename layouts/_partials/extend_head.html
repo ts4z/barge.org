@@ -1,5 +1,9 @@
 {{- /*
-Decorations that move around behind the page.  At most one script per page:
+Scripts for the pages that need them.
+
+Pages with an autoslideshow shortcode get the script that runs it.
+
+The rest are decorations that move around behind the page, at most one per page:
 
 - Error pages name their own in front matter, as "script".
 
@@ -23,8 +27,11 @@ and shares it between pages, so it can't reliably tell them apart.
 {{- else if and $snowSeason (not $memoriam) }}
 {{- $script = "js/snow.js" }}
 {{- end }}
-{{- with $script }}
+{{- $scripts := slice }}
+{{- with $script }}{{ $scripts = $scripts | append . }}{{ end }}
+{{- if .HasShortcode "autoslideshow" }}{{ $scripts = $scripts | append "js/autoslideshow.js" }}{{ end }}
 {{- $options := dict "minify" true "format" "iife" }}
+{{- range $scripts }}
 {{- with resources.Get . | js.Build $options | fingerprint }}
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
 {{- end }}

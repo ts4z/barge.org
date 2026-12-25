@@ -100,7 +100,7 @@ Default type renders using PaperMod's single/list templates (overridden in `layo
 - **`br`** — Renders a `<br>` tag. Required since Hugo disallows raw HTML in Markdown; use in poems/haiku.
 - **`bbb`** — Blue badge/box for inline callouts.
 - **`current-organizers`** — Renders organizer list for an event/year.
-- **`autoslideshow`** / **`autoslideshow-js`** — Auto-advancing image slideshow.
+- **`autoslideshow`** — Auto-advancing image slideshow. Its script loads automatically.
 - **`subdirs`** — Lists subdirectories.
 - **`atlg`** - image gallery
 - **`small-italic`** - editorial note text that will be rendered in small, italic text

@@ -1,3 +1,6 @@
+// OBSOLETE: nothing on the site uses this any more.  The slideshow is now
+// assets/js/autoslideshow.js.  Kept for now; to be deleted much later.
+
 "use strict";
 
 // based on https://www.w3schools.com/howto/howto_js_slideshow.asp
