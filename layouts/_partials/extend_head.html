@@ -1,19 +1,34 @@
 {{- /*
-Falling snow, on sites built from December 20 through January 2 (Las Vegas
-time).  CI rebuilds the site just after midnight every day, which is what turns
-this on and off.  To preview it at other times of year:
+Decorations that move around behind the page.  At most one script per page:
 
-  hugo server --clock 2026-12-25T12:00:00-08:00
+- Error pages have their own.  Pages for the web server name theirs in front
+  matter, as "script"; the 404 page has no front matter, so it's named here.
+
+- Other pages get falling snow, on sites built from December 20 through
+  January 2 (Las Vegas time), but never In Memoriam.  CI rebuilds the site just
+  after midnight every day, which is what turns this on and off.  To preview it
+  at other times of year:
+
+    hugo server --clock 2026-12-25T12:00:00-08:00
 
 This is here and not in extend_footer.html because the theme caches the footer
-and shares it between pages, so it can't reliably leave out In Memoriam.
+and shares it between pages, so it can't reliably tell them apart.
 */ -}}
 {{- $today := time.In "America/Los_Angeles" now }}
 {{- $monthDay := add (mul (int $today.Month) 100) $today.Day }}
 {{- $snowSeason := or (ge $monthDay 1220) (le $monthDay 102) }}
 {{- $memoriam := or (eq .Section "in-memoriam") (eq .Type "memoriam") }}
-{{- if and $snowSeason (not $memoriam) }}
-{{- with resources.Get "js/snow.js" | minify | fingerprint }}
+{{- $script := "" }}
+{{- if eq .Kind "404" }}
+{{- $script = "js/not-found.js" }}
+{{- else if .Params.servedAtAnyPath }}
+{{- $script = .Params.script }}
+{{- else if and $snowSeason (not $memoriam) }}
+{{- $script = "js/snow.js" }}
+{{- end }}
+{{- with $script }}
+{{- $options := dict "minify" true "format" "iife" }}
+{{- with resources.Get . | js.Build $options | fingerprint }}
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
 {{- end }}
 {{- end }}
