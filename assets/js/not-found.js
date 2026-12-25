@@ -1,6 +1,6 @@
 // A night at the casino, for the 404 page.
 //
-// Stick to emoji from Unicode 6 (2010) or earlier, which nearly every device
+// Stick to emoji from Unicode 9 (2016) or earlier, which nearly every device
 // can draw.  Playing cards other than the joker are not emoji, and many devices
 // don't have them.
 import { bounce, drawEmoji } from "./bouncing-emoji.js";
@@ -17,7 +17,7 @@ const blackSuit = (emoji) => (ctx, radius, dark) => {
 // U+FE0F asks for the color emoji and not the plain text versions.
 const colorPlz = (emoji) => emoji + "\uFE0F";
 
-const cocktails = ["🍺", "🥃", "🍸", "🍹"];
+const drinks = ["🍺", "🥃", "🍸", "🍹"];
 
 bounce([
   [blackSuit(colorPlz("♠"))],
@@ -28,6 +28,6 @@ bounce([
   ["🐟"],
   ["🍀"],
 ], {
-  rare: cocktails[Math.floor(Math.random()*cocktails.length)],
+  rare: drinks[Math.floor(Math.random()*drinks.length)],
   rareChance: 0.7,
 });
