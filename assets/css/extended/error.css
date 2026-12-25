@@ -1,0 +1,15 @@
+/* Error pages: the status code with optional text under it, centered together
+   in the window.  See layouts/error/single.html. */
+.error-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 65vh;
+    text-align: center;
+}
+
+.error-page .not-found {
+    position: static;
+    height: auto;
+    line-height: 1.2;
+}
