@@ -1,6 +1,4 @@
 ---
-aliases:
-- /barge2014info.php
 cover:
   image: logos/barge_2014_logo.png
   decorative: true
