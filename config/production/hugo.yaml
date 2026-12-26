@@ -1,0 +1,12 @@
+# Relative URLs are off because this is the configuration used for prod.  Since
+# enabling relative URLs, I've seen various weird URLs from strange
+# compositions of our URL components, particularly from crawlers with
+# questionable behavior.  (It may be that the problem is actually with our
+# error pages, which include the standard header and may be confusing; it may
+# also be with the various client-side redirects we use all over the site.)
+#
+# Note that this configuration is *different* for "staging".  This is a bug;
+# this should be true in the staging environment, and false for PR deploys.
+# But since we don't have a standalone staging environment separate from our PR
+# deploys, we'll just do this for now.
+relativeURLs: true

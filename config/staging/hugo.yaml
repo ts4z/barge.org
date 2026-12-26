@@ -1,1 +1,7 @@
 baseURL: https://test.bjrge.org/
+# Relative URLs are on because this is the configuration used for PRs, which
+# appear in a subdirectory.  This should be split apart into a PR config
+# (true), a beta config (false) and a production config (false) because of
+# issues with composing some paths predictably (perhaps with error pages which
+# can be served at any location, redirect trickery, etc.).
+relativeURLs: true
