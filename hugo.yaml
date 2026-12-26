@@ -34,6 +34,8 @@ params:
   # See layouts/sitemap.xml.
   sitemapStaticDirectories:
     - "rulebook"
+  # Page types to leave out of the RSS feed.  Pointers are only redirects.
+  rssExcludeTypes: ["pointer"]
   description: >-
     This is the home page for the BARGE event in Las Vegas, the EMBARGO event
     in Las Vegas, the ATLARGE event in Atlantic City, and BARGE, Inc., which is
